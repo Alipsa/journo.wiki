@@ -21,8 +21,8 @@ When using named page directives, the layout gets distorted due to some issue in
     /* for a4 portrait
       margin-top: 0;
       margin-left: -50px;
-      margin-right: -46px;
-      padding-left: 58px;       
+      padding-left: 58px;
+      margin-right: -46px;       
     */
 
     /* for letter portrait */
