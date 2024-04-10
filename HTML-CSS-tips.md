@@ -4,7 +4,7 @@ When using named page directives, the layout gets distorted due to some issue in
 
 ```css
 
-  @page defaultPage{
+  @page defaultPage {
      size: letter portrait;
      margin: 20px;
      padding: 0;
