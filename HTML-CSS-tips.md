@@ -1,6 +1,6 @@
 # Paging
 
-When using named page directives, the layout gets distorted due to some issue in flying saucer. You can fix this by adjusting the body as follows:
+When using named page directives, the layout gets distorted due to some issue in flying saucer. You can fix this by adjusting the body as follows (adjust depending on margin/padding settings in the page definition) :
 
 ```css
 
