@@ -6,50 +6,41 @@ When using named page directives, the layout gets distorted due to some issue in
 
   @page defaultPage {
      size: letter portrait;
-     margin: 20px;
+     /* give some space for the header and footer, 
+        margin right must be 1px or it will be outside 
+        of the page (even for non-named pages)*/
+     margin: 20px 1px 20px 0;
      padding: 0;
   }
         
   body {
     /* For a5 portrait
       margin-top: 0;
-      margin-left: -50px;
-      padding-left: 58px; 
-      padding-right: 180px; 
+      margin-right: 149.5px;
     */
 
     /* for a4 portrait
       margin-top: 0;
-      margin-left: -50px;
-      padding-left: 58px;
-      margin-right: -46px;       
+      margin-right: -85px;       
     */
 
     /* for letter portrait */
       margin-top: 0;
-      margin-left: -50px;
-      padding-left: 58px;
-      margin-right: -68px; 
+      margin-right: -107.4px; 
     }
 
     /* for letter landscape 
       margin-top: 0;
-      margin-left: -50px;
-      padding-left: 58px;
-      margin-right: -308px;
+      margin-right: -347px;
     */
 
     /* for a4 landscape 
       margin-top: 0;
-      margin-left: -50px;
-      padding-left: 58px;
-      margin-right: -375px; 
+      margin-right: -414px; 
     */
 
     /* for a5 landscape   
       margin-top: 0;
-      margin-left: -50px;
-      padding-left: 58px;
-      margin-right: -46px;
+      margin-right: -86px;
     */
 ```
