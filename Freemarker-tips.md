@@ -10,4 +10,4 @@ and the you can use it as you would expect e.g:
 ```html
 <div>Date: ${LocalDate.now()}</div>
 ```
-<sup>Note: This is made possible by a BeanWrapper added as a global, shared variable with the name 'statics' to the Freemarker configuration.</sup>
+<sup>Note: This functionality is available from version 0.6.2. It is made possible by a BeanWrapper added as a global, shared variable with the name 'statics' to the Freemarker configuration.</sup>
